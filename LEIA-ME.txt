@@ -1,0 +1,8 @@
+MOTOBOY TRÊS RIOS — catálogo de 34 destinos
+
+1. Extraia o ZIP no computador.
+2. catalogo.csv é a tabela mestre com os nomes dos arquivos locais.
+3. modelo_meta.csv é um modelo preliminar, NÃO pronto para importação: confirme se a Meta aceita serviços de mototáxi e baixe o modelo exigido pela sua conta. Preencha image_link com URLs HTTPS públicas das imagens e link com URLs válidas dos serviços, se exigidas. Os campos availability e condition são convenções de modelo de produtos, não confirmação de compatibilidade de serviços.
+4. Não envie o ZIP como feed. Envie o CSV adaptado pelo Gerenciador de Comércio, se elegível, ou cadastre manualmente no WhatsApp Business usando as imagens.
+5. Confira os itens antes de publicar. Habitat excluído. Cantagalo Popular: R$ 8; Cantagalo Teixeira (Bambas): R$ 10; Cantagalo Parte Baixa (Favelinha): R$ 15.
+Tarifas-base Centro ↔ destino. Chuva +R$ 2; após 22h +R$ 2. Entre bairros, somar tarifas-base; aplicação de adicionais por trecho ainda não definida.
